@@ -1,6 +1,6 @@
 # Royal Notes: Luxury Audio Launch & Go-to-Market
 
-**Positioning a concept true wireless lossless, low-latency headphone**
+**Positioning a concept wireless lossless, low-latency headphone**
 
 Concept launch and funding presentation · 2026
 
@@ -10,7 +10,7 @@ Concept launch and funding presentation · 2026
 
 ## Overview
 
-Research into the hi-fi headphone market identified a gap for a true wireless lossless, low-latency system. The deck tests the opportunity and lays out how to take Royal Notes Monarch to market.
+Research into the hi-fi headphone market identified a gap for a wireless lossless, low-latency system. The deck tests the opportunity and lays out how to take Royal Notes Monarch to market.
 
 ## Key numbers
 
