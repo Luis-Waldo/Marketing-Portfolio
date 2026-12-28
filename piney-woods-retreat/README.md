@@ -16,7 +16,7 @@ A 10-unit, tech-enabled tiny home resort for Houston-area weekenders, remote wor
 
 | Initial investment | ADR | Year 1 occupancy | Year 1 revenue | Year 1 EBITDA | Payback |
 |---|---|---|---|---|---|
-| $1.55M | $225 | 55% | $451K | $294K | 5.2 years |
+| $1.55M | $225 | 55% | $451K | $294K | 5.3 years |
 
 *All figures are projections.*
 
