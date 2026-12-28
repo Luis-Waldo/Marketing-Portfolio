@@ -2,9 +2,9 @@
 
 **Ranked #1 in cohort: $529K simulated revenue at 4.79 ROAS**
 
-Stukent Digital Marketing Simternship · UH-Downtown · Aug 2025 – May 2026 · Individual
+Stukent Digital Marketing Simternship · UH-Downtown · Aug – Dec 2025 · Individual
 
-[**▶ View the full deck**](Simternship-SEO-SEM-Performance.pdf) · [Download PowerPoint](Simternship-SEO-SEM-Performance.pptx)
+[**▶ View the full deck**](Simternship-SEO-SEM-Performance.pdf) · [Certificate](../certificates/Stukent-Digital-Marketing-Simternship-Certificate.pdf) · [Download PowerPoint](Simternship-SEO-SEM-Performance.pptx)
 
 [![Slide preview](preview.gif)](Simternship-SEO-SEM-Performance.pdf)
 
