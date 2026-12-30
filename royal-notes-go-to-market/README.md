@@ -1,29 +1,31 @@
 # Royal Notes: Luxury Audio Launch & Go-to-Market
 
-**Positioning a concept wireless lossless, low-latency headphone**
+**Positioning a concept hi-res wireless lossless headphone**
 
-Concept launch and funding presentation · 2026
+Concept launch and funding presentation · Updated December 2026 · By Luis Waldo
 
-[**▶ View the full deck**](Royal-Notes-Launch-GTM-Strategy.pdf) · [Download PowerPoint](Royal-Notes-Launch-GTM-Strategy.pptx)
+[**▶ View the full deck**](Royal-Notes-Concept-Project.pdf) · [Download PowerPoint](Royal-Notes-Concept-Project.pptx)
 
-[![Slide preview](preview.gif)](Royal-Notes-Launch-GTM-Strategy.pdf)
+[![Slide preview](preview.gif)](Royal-Notes-Concept-Project.pdf)
 
 ## Overview
 
-Research into the hi-fi headphone market identified a gap for a wireless lossless, low-latency system. The deck tests the opportunity and lays out how to take Royal Notes Monarch to market.
+Under $1,000, wireless lossless headphones mostly stop at CD quality. The deck tests that gap and lays out how to take Royal Notes Monarch to market.
 
 ## Key numbers
 
-| Price | Segments | Buyer personas | Launch phases |
-|---|---|---|---|
-| $600–$700 | 4 | 8 | 3 |
+| Price | Year 1 target | Segments | Buyer personas | Launch phases |
+|---|---|---|---|---|
+| $600–$700 | $10M | 4 | 4 | 3 |
+
+*Concept product. Audio specifications are design targets and sales figures are goals.*
 
 ## What the project covers
 
-- Market sizing, SWOT and competitive comparison against Sony, Sennheiser and Focal
+- Market sizing, SWOT and a comparison with Sony, Sennheiser, Bowers & Wilkins, Focal and HED
 - Audiophile, lifestyle, creative-professional and gamer segments, each with its own USP
-- 4Ps, scarcity-driven limited-edition lottery, influencer seeding and experiential events
-- Proposed martech stack: Klaviyo, GA4, Brandwatch, Figma, Adobe Creative Suite
+- 4Ps, limited-edition lottery, influencer seeding and pop-up events
+- Proposed martech stack: Klaviyo, GA4, Brandwatch, Figma, Adobe
 
 ## Skills and techniques
 

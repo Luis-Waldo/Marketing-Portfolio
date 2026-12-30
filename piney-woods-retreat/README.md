@@ -1,35 +1,36 @@
-# Piney Woods Retreat: Project Proposal & Go-to-Market
+# Veiled Hollow: Concept & Go-to-Market
 
-**Feasibility and launch plan for a tiny home glamping resort in Montgomery County, TX**
+**Hidden in plain sight. Magically comfortable.**
 
-Real estate development proposal · April 2026 · Presented by Luis Waldo
+Concept project for a hidden village of high-tech cabins in Montgomery County, TX · Updated December 2026 · By Luis Waldo
 
-[**▶ View the full deck**](PineyWoods-Retreat-Proposal-GTM.pdf) · [Download PowerPoint](PineyWoods-Retreat-Proposal-GTM.pptx)
+[**▶ View the full deck**](Veiled-Hollow-Concept-Project.pdf) · [Download PowerPoint](Veiled-Hollow-Concept-Project.pptx)
 
-[![Slide preview](preview.gif)](PineyWoods-Retreat-Proposal-GTM.pdf)
+[![Slide preview](preview.gif)](Veiled-Hollow-Concept-Project.pdf)
 
 ## Overview
 
-A 10-unit, tech-enabled tiny home resort for Houston-area weekenders, remote workers and short-term-rental guests.
+An escape from the everyday, near The Woodlands. It opens as a place to visit, with a café, gardens and 2 cabins, then grows to 10 cabins as demand proves itself. This project began in April 2026 as Piney Woods Retreat. I rebuilt it with a new name, a phased plan and a fuller budget.
 
 ## Key numbers
 
-| Initial investment | ADR | Year 1 occupancy | Year 1 revenue | Year 1 EBITDA | Payback |
-|---|---|---|---|---|---|
-| $1.55M | $225 | 55% | $451K | $294K | 5.3 years |
+| Total cost | Nightly rate | Occupancy | Revenue, 10 cabins | Profit, 10 cabins | Yield on cost | Payback |
+|---|---|---|---|---|---|---|
+| $2.75M | $275 | 55% | $642K | $294K | 10.7% | 10.6 years |
 
-*All figures are projections.*
+*All figures are planning estimates. Profit is before loans, taxes and long-term repairs. Sources and assumptions are on the last slide.*
 
 ## What the project covers
 
-- Market analysis and four guest personas with matched channels
-- Capital budget and five-year revenue projection ($451K to $740K)
-- Direct-to-consumer booking to avoid an estimated 15% in OTA fees
-- Zoning, insurance and asset-mobility risk mitigation; three-phase rollout
+- Market analysis, local competition and guest personas
+- What guests praise and complain about nearby, and how the design answers it
+- A $25,000 plan for the first 90 days
+- Three-phase budget with 12% contingency, and slow, planned and strong scenarios
+- Operations, permits and risk
 
 ## Skills and techniques
 
-Feasibility analysis · Market research · Financial projections · Customer personas · Direct-to-consumer strategy · Influencer marketing · Risk assessment
+Market research · Competitive analysis · Customer personas · Brand naming and positioning · Launch planning · Budgeting · Financial projections · Scenario testing · Risk assessment
 
 ---
 [← Back to portfolio](../README.md)
